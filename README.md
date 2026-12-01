@@ -36,6 +36,8 @@ Capstone project: a wearable glove that captures arm and hand motion to teleoper
 
 All sensors run at 3.3 V. Addresses assume SparkFun BNO086 breakouts, with the ADR jumper closed on the hand IMU only.
 
+Flex voltage divider: `3V3 -> flex sensor -> GPIO -> 10–47 kΩ resistor -> GND`
+
 ## Roadmap
 
 - [ ] Read all sensors on a breadboard
