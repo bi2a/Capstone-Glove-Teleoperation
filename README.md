@@ -1,4 +1,4 @@
-# Robotic-Hand-Capstone-Project
+# Capstone Glove Teleoperation
 # Sensor Glove Teleoperation for the SO-ARM100 Robot Arm
 
 Capstone project: a wearable glove that captures arm and hand motion to teleoperate a simulated robot arm in MATLAB and, later, a physical follower arm with a camera.
@@ -35,27 +35,6 @@ Capstone project: a wearable glove that captures arm and hand motion to teleoper
 | Flex: thumb, index, middle | GPIO 32, 34, 35 | n/a |
 
 All sensors run at 3.3 V. Addresses assume SparkFun BNO086 breakouts, with the ADR jumper closed on the hand IMU only.
-
-## Joint Mapping
-
-| Human motion | Robot joint |
-|---|---|
-| Upper arm heading | `shoulder_pan` |
-| Upper arm elevation | `shoulder_lift` |
-| Elbow bend | `elbow_flex` |
-| Wrist bend | `wrist_flex` |
-| Forearm/wrist rotation | `wrist_roll` |
-| Finger flexion | `gripper` |
-
-## Software
-
-| File | Description |
-|---|---|
-| `guante.ino` | ESP32 firmware: reads the sensors and sends UDP packets at 50 Hz |
-| `tiny_bno085.h` | I2C driver for multiple IMUs, modified from [bno085-multi](https://github.com/molanocortes/bno085-multi) (MIT) |
-| `receptor_guante.m` | MATLAB receiver: calibration and joint angle estimation |
-
-Packet format (CSV): `time_ms, q1[w,x,y,z], q2[w,x,y,z], q3[w,x,y,z], flex_thumb, flex_index, flex_middle`
 
 ## Roadmap
 
