@@ -57,14 +57,6 @@ All sensors run at 3.3 V. Addresses assume SparkFun BNO086 breakouts, with the A
 
 Packet format (CSV): `time_ms, q1[w,x,y,z], q2[w,x,y,z], q3[w,x,y,z], flex_thumb, flex_index, flex_middle`
 
-## Getting Started
-
-1. Set your Wi-Fi name, password and PC IP address in `guante.ino`. **Do not commit real credentials.**
-2. Check that the I2C addresses in `guante.ino` match the wiring table.
-3. Upload the firmware to the ESP32.
-4. Run `receptor_guante` in MATLAB.
-5. Follow the calibration prompts: arm straight forward, palm down, hand open; then make a fist.
-
 ## Roadmap
 
 - [ ] Read all sensors on a breadboard
