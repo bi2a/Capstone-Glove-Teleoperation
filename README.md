@@ -48,7 +48,7 @@ All sensors run at 3.3 V. Addresses assume SparkFun BNO086 breakouts, with the A
 
 - B. Fang, D. Guo, F. Sun, H. Liu, Y. Wu, "A robotic hand-arm teleoperation system using human arm/hand with a novel data glove," IEEE ROBIO, 2015.
 - B. Fang, F. Sun, H. Liu, D. Guo, "A novel data glove using inertial and magnetic sensors for motion capture and robotic arm-hand teleoperation," *Industrial Robot*, 44(2), 2017.
-- [SO-ARM100 repository](https://github.com/TheRobotStudio/SO-ARM100)
+- [SO-ARM100 repository](https://github.com/TheRobotStudio/SO-ARM100) (no changes made)
 
 ## Team
 
