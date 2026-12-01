@@ -3,7 +3,7 @@
 
 Capstone project: a wearable glove that captures arm and hand motion to teleoperate a simulated robot arm in MATLAB and, later, a physical follower arm with a camera.
 
-> **Status:** work in progress. The initial code has not yet been validated on hardware.
+> **Status:** work in progress. 
 
 ## Objectives
 
